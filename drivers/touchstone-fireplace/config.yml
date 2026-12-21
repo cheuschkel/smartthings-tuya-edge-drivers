@@ -1,0 +1,6 @@
+name: touchstone-fireplace
+packageKey: touchstone-fireplace-tuya-lan
+description: Touchstone Wi-Fi electric fireplaces (Tuya) over the local network
+permissions:
+  lan: {}
+  discovery: {}

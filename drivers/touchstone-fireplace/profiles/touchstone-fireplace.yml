@@ -1,0 +1,108 @@
+name: touchstone-fireplace.v1
+components:
+  - id: main
+    label: "Fireplace"
+    capabilities:
+      - id: switch
+        version: 1
+      - id: temperatureMeasurement
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: Switch
+  - id: flame
+    label: "Flame"
+    capabilities:
+      - id: switchLevel
+        version: 1
+      - id: reasonghost62682.flameColor
+        version: 1
+    categories:
+      - name: Light
+  - id: heater
+    label: "Heater"
+    capabilities:
+      - id: thermostatMode
+        version: 1
+      - id: thermostatHeatingSetpoint
+        version: 1
+      - id: reasonghost62682.heatLevel
+        version: 1
+    categories:
+      - name: Thermostat
+preferences:
+  - title: "Fireplace model"
+    name: model
+    description: "Controls stay off until you pick your model. Choose only a model listed for your fireplace."
+    required: true
+    preferenceType: enumeration
+    definition:
+      options:
+        none: "Not selected (read-only)"
+        rqs9tocjz6k6jlhj: "9-color (Sideline Deluxe 86276)"
+      default: none
+  - title: "IP address"
+    name: ipAddress
+    description: "The fireplace's local IP address. Reserve it in your router so it doesn't change."
+    required: true
+    preferenceType: string
+    definition:
+      stringType: text
+      minLength: 7
+      maxLength: 15
+      default: "192.168.1.100"
+  - title: "Device ID"
+    name: deviceId
+    description: "Tuya device ID, from tinytuya or the Tuya IoT platform"
+    required: true
+    preferenceType: string
+    definition:
+      stringType: text
+      minLength: 20
+      maxLength: 25
+      default: "00000000000000000000"
+  - title: "Local key"
+    name: localKey
+    description: "16-character Tuya local key. Paste it; don't type it."
+    required: true
+    preferenceType: string
+    definition:
+      stringType: password
+      minLength: 16
+      maxLength: 16
+      default: "0000000000000000"
+  - title: "Allow heat control"
+    name: allowHeat
+    description: "Off by default. When on, SmartThings can turn the heater on. Heat always turns off by itself after the auto-off time."
+    required: true
+    preferenceType: boolean
+    definition:
+      default: false
+  - title: "Heat auto-off (minutes)"
+    name: heatAutoOffMinutes
+    description: "Turn heat off after this long (max 480 = 8 h). Only works while the hub is online."
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 1
+      maximum: 480
+      default: 120
+  - title: "Heat setpoint at start (F)"
+    name: heatStartSetpoint
+    description: "Target temperature sent each time heat is turned on (68-88 F)"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 68
+      maximum: 88
+      default: 70
+  - title: "Status check interval (seconds)"
+    name: pollInterval
+    description: "How often to read the fireplace's state"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 10
+      maximum: 600
+      default: 30

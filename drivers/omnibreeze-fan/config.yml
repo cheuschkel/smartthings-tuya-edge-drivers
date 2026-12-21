@@ -1,0 +1,6 @@
+name: omnibreeze-fan
+packageKey: omnibreeze-fan-tuya-lan
+description: OmniBreeze Wi-Fi tower fans (Tuya protocol 3.4) over the local network
+permissions:
+  lan: {}
+  discovery: {}

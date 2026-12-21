@@ -1,0 +1,232 @@
+{
+  "dashboard": {
+    "states": [
+      {
+        "label": "{{color.value}}"
+      }
+    ],
+    "actions": []
+  },
+  "detailView": [
+    {
+      "label": "Color",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setColor",
+          "alternatives": [
+            {
+              "key": "Orange",
+              "value": "Orange",
+              "type": "active"
+            },
+            {
+              "key": "Green",
+              "value": "Green",
+              "type": "active"
+            },
+            {
+              "key": "Blue",
+              "value": "Blue",
+              "type": "active"
+            },
+            {
+              "key": "White",
+              "value": "White",
+              "type": "active"
+            },
+            {
+              "key": "Green + Orange",
+              "value": "Green + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Orange",
+              "value": "Blue + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Orange + White",
+              "value": "Orange + White",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Green",
+              "value": "Blue + Green",
+              "type": "active"
+            },
+            {
+              "key": "Green + White",
+              "value": "Green + White",
+              "type": "active"
+            }
+          ]
+        },
+        "state": {
+          "value": "color.value",
+          "alternatives": [
+            {
+              "key": "Orange",
+              "value": "Orange",
+              "type": "active"
+            },
+            {
+              "key": "Green",
+              "value": "Green",
+              "type": "active"
+            },
+            {
+              "key": "Blue",
+              "value": "Blue",
+              "type": "active"
+            },
+            {
+              "key": "White",
+              "value": "White",
+              "type": "active"
+            },
+            {
+              "key": "Green + Orange",
+              "value": "Green + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Orange",
+              "value": "Blue + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Orange + White",
+              "value": "Orange + White",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Green",
+              "value": "Blue + Green",
+              "type": "active"
+            },
+            {
+              "key": "Green + White",
+              "value": "Green + White",
+              "type": "active"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Color",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "Orange",
+              "value": "Orange",
+              "type": "active"
+            },
+            {
+              "key": "Green",
+              "value": "Green",
+              "type": "active"
+            },
+            {
+              "key": "Blue",
+              "value": "Blue",
+              "type": "active"
+            },
+            {
+              "key": "White",
+              "value": "White",
+              "type": "active"
+            },
+            {
+              "key": "Green + Orange",
+              "value": "Green + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Orange",
+              "value": "Blue + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Orange + White",
+              "value": "Orange + White",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Green",
+              "value": "Blue + Green",
+              "type": "active"
+            },
+            {
+              "key": "Green + White",
+              "value": "Green + White",
+              "type": "active"
+            }
+          ],
+          "value": "color.value"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "label": "Color",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "Orange",
+              "value": "Orange",
+              "type": "active"
+            },
+            {
+              "key": "Green",
+              "value": "Green",
+              "type": "active"
+            },
+            {
+              "key": "Blue",
+              "value": "Blue",
+              "type": "active"
+            },
+            {
+              "key": "White",
+              "value": "White",
+              "type": "active"
+            },
+            {
+              "key": "Green + Orange",
+              "value": "Green + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Orange",
+              "value": "Blue + Orange",
+              "type": "active"
+            },
+            {
+              "key": "Orange + White",
+              "value": "Orange + White",
+              "type": "active"
+            },
+            {
+              "key": "Blue + Green",
+              "value": "Blue + Green",
+              "type": "active"
+            },
+            {
+              "key": "Green + White",
+              "value": "Green + White",
+              "type": "active"
+            }
+          ],
+          "command": "setColor"
+        }
+      }
+    ]
+  }
+}

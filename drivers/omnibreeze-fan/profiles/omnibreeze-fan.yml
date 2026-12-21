@@ -1,0 +1,59 @@
+name: omnibreeze-fan.v1
+components:
+  - id: main
+    label: "Fan"
+    capabilities:
+      - id: switch
+        version: 1
+      - id: fanSpeed
+        version: 1
+      - id: fanOscillationMode
+        version: 1
+      - id: reasonghost62682.fanPreset
+        version: 1
+      - id: temperatureMeasurement
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: Fan
+preferences:
+  - title: "Fan model"
+    name: model
+    description: "Controls stay off until you pick your model. Choose only a model listed for your fan."
+    required: true
+    preferenceType: enumeration
+    definition:
+      options:
+        none: "Not selected (read-only)"
+        kuskdnpwgso1qinx: "Tower Fan 5M-F (5 speeds)"
+      default: none
+  - title: "IP address"
+    name: ipAddress
+    description: "The fan's local IP address. Reserve it in your router so it doesn't change."
+    required: true
+    preferenceType: string
+    definition:
+      stringType: text
+      minLength: 7
+      maxLength: 15
+      default: "192.168.1.100"
+  - title: "Local key"
+    name: localKey
+    description: "16-character Tuya local key. Paste it; don't type it."
+    required: true
+    preferenceType: string
+    definition:
+      stringType: password
+      minLength: 16
+      maxLength: 16
+      default: "0000000000000000"
+  - title: "Status check interval (seconds)"
+    name: pollInterval
+    description: "How often to read the fan's state"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 10
+      maximum: 600
+      default: 30

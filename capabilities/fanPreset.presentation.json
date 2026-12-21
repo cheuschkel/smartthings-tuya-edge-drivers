@@ -1,0 +1,132 @@
+{
+  "dashboard": {
+    "states": [
+      {
+        "label": "{{preset.value}}"
+      }
+    ],
+    "actions": []
+  },
+  "detailView": [
+    {
+      "label": "Mode",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setPreset",
+          "alternatives": [
+            {
+              "key": "Normal",
+              "value": "Normal",
+              "type": "active"
+            },
+            {
+              "key": "Nature",
+              "value": "Nature",
+              "type": "active"
+            },
+            {
+              "key": "Sleep",
+              "value": "Sleep",
+              "type": "active"
+            },
+            {
+              "key": "Smart",
+              "value": "Smart",
+              "type": "active"
+            }
+          ]
+        },
+        "state": {
+          "value": "preset.value",
+          "alternatives": [
+            {
+              "key": "Normal",
+              "value": "Normal",
+              "type": "active"
+            },
+            {
+              "key": "Nature",
+              "value": "Nature",
+              "type": "active"
+            },
+            {
+              "key": "Sleep",
+              "value": "Sleep",
+              "type": "active"
+            },
+            {
+              "key": "Smart",
+              "value": "Smart",
+              "type": "active"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Mode",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "Normal",
+              "value": "Normal",
+              "type": "active"
+            },
+            {
+              "key": "Nature",
+              "value": "Nature",
+              "type": "active"
+            },
+            {
+              "key": "Sleep",
+              "value": "Sleep",
+              "type": "active"
+            },
+            {
+              "key": "Smart",
+              "value": "Smart",
+              "type": "active"
+            }
+          ],
+          "value": "preset.value"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "label": "Mode",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "Normal",
+              "value": "Normal",
+              "type": "active"
+            },
+            {
+              "key": "Nature",
+              "value": "Nature",
+              "type": "active"
+            },
+            {
+              "key": "Sleep",
+              "value": "Sleep",
+              "type": "active"
+            },
+            {
+              "key": "Smart",
+              "value": "Smart",
+              "type": "active"
+            }
+          ],
+          "command": "setPreset"
+        }
+      }
+    ]
+  }
+}

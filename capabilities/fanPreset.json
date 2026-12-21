@@ -1,0 +1,37 @@
+{
+  "name": "Fan Preset",
+  "attributes": {
+    "preset": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "maxLength": 32
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "setter": "setPreset",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setPreset": {
+      "name": "setPreset",
+      "arguments": [
+        {
+          "name": "preset",
+          "optional": false,
+          "schema": {
+            "type": "string",
+            "maxLength": 32
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Flame Color",
+  "attributes": {
+    "color": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "maxLength": 32
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "setter": "setColor",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setColor": {
+      "name": "setColor",
+      "arguments": [
+        {
+          "name": "color",
+          "optional": false,
+          "schema": {
+            "type": "string",
+            "maxLength": 32
+          }
+        }
+      ]
+    }
+  }
+}

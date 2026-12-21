@@ -1,0 +1,43 @@
+{
+  "name": "Heat Level",
+  "attributes": {
+    "heatLevel": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "low",
+              "high"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "setter": "setHeatLevel",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setHeatLevel": {
+      "name": "setHeatLevel",
+      "arguments": [
+        {
+          "name": "heatLevel",
+          "optional": false,
+          "schema": {
+            "type": "string",
+            "enum": [
+              "low",
+              "high"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

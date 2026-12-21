@@ -1,0 +1,13 @@
+# Contain Tuya local keys / device secrets: never commit
+devices.json
+tinytuya.json
+tuya-raw.json
+snapshot.json
+.venv/
+build/
+# Local tool output and caches
+__pycache__/
+*.pyc
+.DS_Store
+# Personal working notes (home network, account IDs): never commit
+CLAUDE.local.md

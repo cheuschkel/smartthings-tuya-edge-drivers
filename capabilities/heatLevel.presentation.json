@@ -1,0 +1,92 @@
+{
+  "dashboard": {
+    "states": [
+      {
+        "label": "{{heatLevel.value}}"
+      }
+    ],
+    "actions": []
+  },
+  "detailView": [
+    {
+      "label": "Heat level",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setHeatLevel",
+          "alternatives": [
+            {
+              "key": "low",
+              "value": "Low",
+              "type": "active"
+            },
+            {
+              "key": "high",
+              "value": "High",
+              "type": "active"
+            }
+          ]
+        },
+        "state": {
+          "value": "heatLevel.value",
+          "alternatives": [
+            {
+              "key": "low",
+              "value": "Low",
+              "type": "active"
+            },
+            {
+              "key": "high",
+              "value": "High",
+              "type": "active"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Heat level",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "low",
+              "value": "Low",
+              "type": "active"
+            },
+            {
+              "key": "high",
+              "value": "High",
+              "type": "active"
+            }
+          ],
+          "value": "heatLevel.value"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "label": "Heat level",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "low",
+              "value": "Low",
+              "type": "active"
+            },
+            {
+              "key": "high",
+              "value": "High",
+              "type": "active"
+            }
+          ],
+          "command": "setHeatLevel"
+        }
+      }
+    ]
+  }
+}
